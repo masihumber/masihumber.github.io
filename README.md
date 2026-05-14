@@ -1,11 +1,11 @@
 # project Title
 A short description of what this project does and who it's for 
 
-##Installation
+## Installation
 
 steps to install and run the project
 
-##Usage
+## Usage
 
 Examples of how to use project.
 
