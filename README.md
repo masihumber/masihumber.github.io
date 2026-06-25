@@ -1,6 +1,5 @@
 # project Title
-A short description of what this project does and who it's for 
-
+Student Grade Calculator
 ## Installation
 
 steps to install and run the project
